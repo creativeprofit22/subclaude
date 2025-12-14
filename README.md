@@ -33,10 +33,10 @@ Your App → subclaude → Claude CLI → Your Max/Pro Subscription → Claude
 
 ```bash
 # From GitHub
-npm install github:yourusername/subclaude
+npm install github:creativeprofit22/subclaude
 
 # Or clone and link locally
-git clone https://github.com/yourusername/subclaude
+git clone https://github.com/creativeprofit22/subclaude
 cd subclaude && npm link
 ```
 

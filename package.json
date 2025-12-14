@@ -26,7 +26,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yourusername/subclaude.git"
+    "url": "git+https://github.com/creativeprofit22/subclaude.git"
   },
   "devDependencies": {
     "@types/node": "^25.0.2",
