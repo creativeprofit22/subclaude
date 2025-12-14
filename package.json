@@ -1,0 +1,39 @@
+{
+  "name": "subclaude",
+  "version": "1.0.0",
+  "description": "Use your Claude Max/Pro subscription in Node.js apps - no API key needed",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "ai",
+    "llm",
+    "claude-max",
+    "claude-pro",
+    "subscription",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/subclaude.git"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.2",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
